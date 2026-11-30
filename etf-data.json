@@ -1,6 +1,6 @@
 {
-  "total_assets": 310846.47,
-  "cash": 242260.55,
+  "total_assets": 312492.65,
+  "cash": 266218.34,
   "today_pnl": 0,
   "macro_score": 40,
   "macro_status": "defense",
@@ -16,8 +16,8 @@
     {
       "code": "512480",
       "name": "半导体ETF",
-      "shares": 55557.36,
-      "cash": 78244.77,
+      "shares": 26926.8,
+      "cash": 102202.55,
       "score": 68.0,
       "signal": "持仓中"
     },
@@ -43,9 +43,9 @@
     "trades": 406
   },
   "monitor": {
-    "pid": "733",
+    "pid": "736",
     "status": "运行中"
   },
   "version": "v3.5-cpi-defense",
-  "updated_at": "2026-11-30 11:03:36"
+  "updated_at": "2026-11-30 13:08:09"
 }
