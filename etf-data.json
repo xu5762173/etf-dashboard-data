@@ -1,6 +1,6 @@
 {
-  "total_assets": 306939.69,
-  "cash": 206498.5,
+  "total_assets": 310846.47,
+  "cash": 242260.55,
   "today_pnl": 0,
   "macro_score": 40,
   "macro_status": "defense",
@@ -8,10 +8,10 @@
     {
       "code": "515880",
       "name": "通信ETF",
-      "shares": 27167.12,
-      "cash": 50000.0,
+      "shares": 0,
+      "cash": 61814.74,
       "score": 62.7,
-      "signal": "持仓中"
+      "signal": "空仓"
     },
     {
       "code": "512480",
@@ -24,8 +24,8 @@
     {
       "code": "588200",
       "name": "科创芯片ETF",
-      "shares": 50158.64,
-      "cash": 78253.73,
+      "shares": 24430.07,
+      "cash": 102201.05,
       "score": 46.1,
       "signal": "持仓中"
     }
@@ -43,9 +43,9 @@
     "trades": 406
   },
   "monitor": {
-    "pid": "662",
+    "pid": "733",
     "status": "运行中"
   },
   "version": "v3.5-cpi-defense",
-  "updated_at": "2026-11-30 09:01:56"
+  "updated_at": "2026-11-30 11:03:36"
 }
