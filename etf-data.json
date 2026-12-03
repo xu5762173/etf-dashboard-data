@@ -1,7 +1,7 @@
 {
-  "total_assets": 312615.34,
+  "total_assets": 312309.69,
   "cash": 266218.34,
-  "today_pnl": 0,
+  "today_pnl": -305.65,
   "macro_score": 42,
   "macro_status": "defense",
   "positions": [
@@ -43,9 +43,9 @@
     "trades": 406
   },
   "monitor": {
-    "pid": "710",
+    "pid": "605",
     "status": "运行中"
   },
   "version": "v3.5-cpi-defense",
-  "updated_at": "2026-12-03 09:09:11"
+  "updated_at": "2026-12-03 11:05:00"
 }
