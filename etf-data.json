@@ -1,7 +1,7 @@
 {
   "total_assets": 312615.34,
   "cash": 266218.34,
-  "today_pnl": 992.72,
+  "today_pnl": 0,
   "macro_score": 42,
   "macro_status": "defense",
   "positions": [
@@ -10,7 +10,7 @@
       "name": "通信ETF",
       "shares": 0,
       "cash": 61814.74,
-      "score": 63.6,
+      "score": 65.0,
       "signal": "空仓"
     },
     {
@@ -26,7 +26,7 @@
       "name": "科创芯片ETF",
       "shares": 24430.07,
       "cash": 102201.05,
-      "score": 58.8,
+      "score": 58.4,
       "signal": "持仓中"
     }
   ],
@@ -43,9 +43,9 @@
     "trades": 406
   },
   "monitor": {
-    "pid": "733",
+    "pid": "710",
     "status": "运行中"
   },
   "version": "v3.5-cpi-defense",
-  "updated_at": "2026-12-02 15:04:46"
+  "updated_at": "2026-12-03 09:09:11"
 }
