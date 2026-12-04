@@ -10,7 +10,7 @@
       "name": "通信ETF",
       "shares": 0,
       "cash": 61814.74,
-      "score": 65.0,
+      "score": 65.5,
       "signal": "空仓"
     },
     {
@@ -18,7 +18,7 @@
       "name": "半导体ETF",
       "shares": 26926.8,
       "cash": 102202.55,
-      "score": 57.8,
+      "score": 62.7,
       "signal": "持仓中"
     },
     {
@@ -26,7 +26,7 @@
       "name": "科创芯片ETF",
       "shares": 24430.07,
       "cash": 102201.05,
-      "score": 58.4,
+      "score": 64.7,
       "signal": "持仓中"
     }
   ],
@@ -43,9 +43,9 @@
     "trades": 406
   },
   "monitor": {
-    "pid": "669",
+    "pid": "602",
     "status": "运行中"
   },
   "version": "v3.5-cpi-defense",
-  "updated_at": "2026-12-03 15:04:36"
+  "updated_at": "2026-12-04 09:07:09"
 }
