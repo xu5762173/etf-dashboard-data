@@ -1,13 +1,14 @@
 {
   "total_assets": 247379.3,
   "cash": 247379.3,
-  "market_value": 65166.41,
-  "total_assets_with_positions": 312545.72,
+  "market_value": 64840.6,
+  "total_assets_with_positions": 312219.91,
   "realized_pnl": 11075.67,
-  "floating_pnl": 574.65,
-  "today_pnl": 0,
+  "floating_pnl": 248.84,
+  "today_pnl": 0.0,
   "macro_score": 36,
   "macro_status": "defense",
+  "macro_status_cn": "防守",
   "positions": [
     {
       "code": "515880",
@@ -16,12 +17,14 @@
       "cash": 0.0,
       "score": 69.2,
       "signal": "持仓中",
-      "current_price": 0.406,
-      "change_pct": 1.0,
-      "market_value": 61543.98,
-      "day_float_pnl": 606.34,
+      "current_price": 0.404,
+      "change_pct": 0.5,
+      "market_value": 61240.81,
+      "day_float_pnl": 303.17,
       "realized_pnl": 1817.24,
-      "quote_time": "20261214110355"
+      "avg_cost": 0.40768423760524863,
+      "cooldown_until": "",
+      "quote_time": "20261214130319"
     },
     {
       "code": "512480",
@@ -30,12 +33,14 @@
       "cash": 120900.84,
       "score": 64.8,
       "signal": "持仓中",
-      "current_price": 0.8,
-      "change_pct": -0.87,
-      "market_value": 3622.43,
-      "day_float_pnl": -31.7,
+      "current_price": 0.795,
+      "change_pct": -1.49,
+      "market_value": 3599.79,
+      "day_float_pnl": -54.34,
       "realized_pnl": 2923.15,
-      "quote_time": "20261214110355"
+      "avg_cost": 0.773,
+      "cooldown_until": "2026-11-21",
+      "quote_time": "20261214130319"
     },
     {
       "code": "588200",
@@ -44,12 +49,14 @@
       "cash": 126478.46,
       "score": 62.8,
       "signal": "空仓",
-      "current_price": 0.906,
-      "change_pct": -0.77,
+      "current_price": 0.9,
+      "change_pct": -1.42,
       "market_value": 0.0,
-      "day_float_pnl": 0.0,
+      "day_float_pnl": -0.0,
       "realized_pnl": 6335.28,
-      "quote_time": "20261214110357"
+      "avg_cost": null,
+      "cooldown_until": "2026-11-21",
+      "quote_time": "20261214130321"
     }
   ],
   "strategy": {
@@ -65,10 +72,10 @@
     "trades": 258
   },
   "monitor": {
-    "pid": "779",
+    "pid": "974",
     "status": "运行中"
   },
   "version": "v3.4-trend-fast",
-  "updated_at": "2026-12-14 11:03:58",
-  "data_note": "按本次定时任务口径 total_assets=cash；另列 market_value/total_assets_with_positions/floating_pnl。行情为腾讯实时快照，今日已实现成交为0；监控于11:02重启。"
+  "updated_at": "2026-12-14 13:03:22",
+  "data_note": "按本次定时任务口径 total_assets=cash；另列 market_value/total_assets_with_positions/floating_pnl。行情为腾讯实时快照；今日已实现成交盈亏为0。监控于13:02重启，心跳13:02:48更新。"
 }
