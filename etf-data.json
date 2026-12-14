@@ -1,8 +1,10 @@
 {
-  "total_assets": 311971.07,
+  "total_assets": 247379.3,
   "cash": 247379.3,
-  "market_value": 64591.77,
+  "market_value": 65166.41,
+  "total_assets_with_positions": 312545.72,
   "realized_pnl": 11075.67,
+  "floating_pnl": 574.65,
   "today_pnl": 0,
   "macro_score": 36,
   "macro_status": "defense",
@@ -14,8 +16,12 @@
       "cash": 0.0,
       "score": 69.2,
       "signal": "持仓中",
-      "market_value": 60937.64,
-      "realized_pnl": 1817.24
+      "current_price": 0.406,
+      "change_pct": 1.0,
+      "market_value": 61543.98,
+      "day_float_pnl": 606.34,
+      "realized_pnl": 1817.24,
+      "quote_time": "20261214110355"
     },
     {
       "code": "512480",
@@ -24,8 +30,12 @@
       "cash": 120900.84,
       "score": 64.8,
       "signal": "持仓中",
-      "market_value": 3654.13,
-      "realized_pnl": 2923.15
+      "current_price": 0.8,
+      "change_pct": -0.87,
+      "market_value": 3622.43,
+      "day_float_pnl": -31.7,
+      "realized_pnl": 2923.15,
+      "quote_time": "20261214110355"
     },
     {
       "code": "588200",
@@ -34,8 +44,12 @@
       "cash": 126478.46,
       "score": 62.8,
       "signal": "空仓",
+      "current_price": 0.906,
+      "change_pct": -0.77,
       "market_value": 0.0,
-      "realized_pnl": 6335.28
+      "day_float_pnl": 0.0,
+      "realized_pnl": 6335.28,
+      "quote_time": "20261214110357"
     }
   ],
   "strategy": {
@@ -51,10 +65,10 @@
     "trades": 258
   },
   "monitor": {
-    "pid": "814",
+    "pid": "779",
     "status": "运行中"
   },
   "version": "v3.4-trend-fast",
-  "updated_at": "2026-12-14 09:08:27",
-  "data_note": "盘前/未开盘，行情为2026-12-11收盘价；total_assets=cash+持仓市值，today_pnl=0（今日尚无成交）"
+  "updated_at": "2026-12-14 11:03:58",
+  "data_note": "按本次定时任务口径 total_assets=cash；另列 market_value/total_assets_with_positions/floating_pnl。行情为腾讯实时快照，今日已实现成交为0；监控于11:02重启。"
 }
