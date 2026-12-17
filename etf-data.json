@@ -1,6 +1,6 @@
 {
-  "total_assets": 247379.3043344743,
-  "cash": 247379.3043344743,
+  "total_assets": 231720.47494394326,
+  "cash": 231720.47494394326,
   "today_pnl": 0,
   "macro_score": 45,
   "macro_status": "防守",
@@ -24,10 +24,10 @@
     {
       "code": "588200",
       "name": "科创芯片ETF",
-      "shares": 0.0,
-      "cash": 126478.46116415932,
+      "shares": 17090.518213082305,
+      "cash": 110819.6317736283,
       "score": 66.3,
-      "signal": "空仓"
+      "signal": "持仓中"
     }
   ],
   "strategy": {
@@ -43,9 +43,9 @@
     "trades": 258
   },
   "monitor": {
-    "pid": "687",
+    "pid": "870",
     "status": "运行中"
   },
   "version": "v3.4-trend-fast",
-  "updated_at": "2026-12-17 11:02:01"
+  "updated_at": "2026-12-17 13:02:05"
 }
