@@ -1,32 +1,32 @@
 {
-  "total_assets": 231720.47494394326,
-  "cash": 231720.47494394326,
+  "total_assets": 231720.47,
+  "cash": 231720.47,
   "today_pnl": 0,
-  "macro_score": 45,
-  "macro_status": "防守",
+  "macro_score": 50.0,
+  "macro_status": "均衡",
   "positions": [
     {
       "code": "515880",
       "name": "通信ETF",
       "shares": 151586.16203555322,
       "cash": 0.0,
-      "score": 63.6,
+      "score": 67.7,
       "signal": "持仓中"
     },
     {
       "code": "512480",
       "name": "半导体ETF",
       "shares": 4528.040451176643,
-      "cash": 120900.84317031497,
-      "score": 66.5,
+      "cash": 120900.84,
+      "score": 68.1,
       "signal": "持仓中"
     },
     {
       "code": "588200",
       "name": "科创芯片ETF",
       "shares": 17090.518213082305,
-      "cash": 110819.6317736283,
-      "score": 66.3,
+      "cash": 110819.63,
+      "score": 68.7,
       "signal": "持仓中"
     }
   ],
@@ -43,9 +43,9 @@
     "trades": 258
   },
   "monitor": {
-    "pid": "844",
+    "pid": "949",
     "status": "运行中"
   },
   "version": "v3.4-trend-fast",
-  "updated_at": "2026-12-17 15:01:17"
+  "updated_at": "2026-12-18 09:01:27"
 }
