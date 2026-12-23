@@ -2,7 +2,7 @@
   "total_assets": 231720.47,
   "cash": 231720.47,
   "today_pnl": 0,
-  "macro_score": 48,
+  "macro_score": 45,
   "macro_status": "均衡",
   "positions": [
     {
@@ -43,9 +43,9 @@
     "trades": 258
   },
   "monitor": {
-    "pid": "814",
+    "pid": "797",
     "status": "运行中"
   },
   "version": "v3.4-trend-fast",
-  "updated_at": "2026-12-22 15:02:02"
+  "updated_at": "2026-12-23 09:01:08"
 }
