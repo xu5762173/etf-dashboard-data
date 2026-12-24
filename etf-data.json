@@ -43,9 +43,9 @@
     "trades": 258
   },
   "monitor": {
-    "pid": "765",
+    "pid": "733",
     "status": "运行中"
   },
   "version": "v3.4-trend-fast",
-  "updated_at": "2026-12-24 09:03:19"
+  "updated_at": "2026-12-24 11:03:10"
 }
