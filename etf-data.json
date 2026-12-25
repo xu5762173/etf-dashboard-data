@@ -1,6 +1,6 @@
 {
-  "total_assets": 216061.64,
-  "cash": 216061.64,
+  "total_assets": 200402.81,
+  "cash": 200402.81,
   "today_pnl": 0,
   "macro_score": 45,
   "macro_status": "均衡",
@@ -16,8 +16,8 @@
     {
       "code": "512480",
       "name": "半导体ETF",
-      "shares": 4528.04,
-      "cash": 120900.84,
+      "shares": 25856.262,
+      "cash": 105242.01,
       "score": 73.4,
       "signal": "持仓中"
     },
@@ -43,9 +43,9 @@
     "trades": 258
   },
   "monitor": {
-    "pid": "769",
+    "pid": "765",
     "status": "运行中"
   },
   "version": "v3.4-trend-fast",
-  "updated_at": "2026-12-25 11:02:53"
+  "updated_at": "2026-12-25 13:02:10"
 }
